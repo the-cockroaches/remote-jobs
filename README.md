@@ -458,6 +458,7 @@ https://happyer.io/browse-jobs
 https://hashicorp.com/  
 https://hasjob.co/  
 https://headway.io/  
+https://healthvietnam.com/jobs/location/hybrid  
 https://heapanalytics.com/  
 https://hectorkitchen.recruitee.com/#section-121611  
 https://heetch.com/  
