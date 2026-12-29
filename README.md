@@ -55,7 +55,6 @@ http://zignaly.io/
 https://10up.com/  
 https://10up.com/careers/  
 https://11onze.breezy.hr/  
-https://15five.com  
 https://15five.com/  
 https://17hats.com/  
 https://18f.gsa.gov/  
@@ -273,7 +272,6 @@ https://cryptojobslist.com/remote
 https://cueup.io/  
 https://customer.io  
 https://cyberwhale.tech  
-https://dailyremote.com  
 https://dailyremote.com/  
 https://dalenys.com/  
 https://dappradar.com/  
@@ -825,7 +823,6 @@ https://remotejobs.lat/
 https://remoteleaf.com  
 https://remoteok.io/  
 https://remotepeople.io/  
-https://remotesome.com  
 https://remotesome.com/  
 https://remotextra.com/  
 https://remotive.io/  
