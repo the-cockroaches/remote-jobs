@@ -15,7 +15,6 @@ https://remoteyeah.com
 
 http://achievetestprep.com/careers  
 http://aivitex.de/  
-https://andela.com/  
 https://animalz.co/join-us/  
 http://betterup.co  
 https://bill.com/about-us/jobs  
@@ -233,7 +232,6 @@ https://codementor.io/
 https://codepen.io  
 https://codesandbox.io  
 https://codeship.com/  
-https://codestunts.com  
 https://codestunts.com/  
 https://codi.coop/en/about-us/busquem-socies/  
 https://cofense.com  
@@ -303,7 +301,6 @@ https://diversifytech.co/job-board
 https://dnsimple.com/  
 https://doc.clickup.com/p/h/4aw7y-533/ff8c70b304156ba/4aw7y-533  
 https://docker.com  
-https://doist.com  
 https://doist.com/  
 https://doist.com/jobs/  
 https://donestreet.com/  
@@ -400,7 +397,6 @@ https://getfilecloud.com/
 https://getharvest.com/  
 https://getimpala.com/  
 https://getsession.com  
-https://getshogun.com  
 https://getshogun.com/  
 https://getspruce.com/  
 https://getstencil.com/  
@@ -569,7 +565,6 @@ https://kodify.recruitee.com/#section-26652
 https://koding.com  
 https://komoot.com  
 https://konkurenta.com  
-https://kraken.com  
 https://kraken.com/  
 https://kuali.co  
 https://labelbox.com/  
@@ -634,11 +629,9 @@ https://lullabot.com/
 https://lullabot.com/jobs  
 https://luxoft.com/  
 https://lytx.com/en-us/about-us/careers  
-https://madewithlove.com  
 https://madewithlove.com/  
 https://madewithover.com/  
 https://mahisoft.com/  
-https://mailerlite.com  
 https://mailerlite.com/  
 https://mailtrack.io/blog/tag/jobs/  
 https://malt.com/  
@@ -668,7 +661,6 @@ https://mindera.com/
 https://mixcloud.com/  
 https://mixmax.com  
 https://mixmax.com/careers  
-https://mobilejazz.com  
 https://mobilejazz.com/  
 https://modsquad.com/  
 https://moduscreate.com/  
@@ -748,7 +740,6 @@ https://payscale.com/
 https://paytmlabs.com/  
 https://pccomponentes.com/trabaja-con-nosotros  
 https://people-doc.com  
-https://percona.com  
 https://percona.com/  
 https://pex.com  
 https://pilot.co/  
@@ -802,7 +793,6 @@ https://reboot.studio/
 https://rechargepayments.com/  
 https://recurly.com/  
 https://redditinc.com  
-https://redhat.com  
 https://redhat.com/  
 https://redmonk.com  
 https://redoxengine.com/  
@@ -817,7 +807,6 @@ https://remote.works-hub.com
 https://remote4me.com/  
 https://remotebase.com  
 https://remotecrew.io  
-https://remotees.com/  
 https://remotefirstjobs.com/  
 https://remotegamejobs.com/  
 https://remotejobs.lat/  
@@ -862,7 +851,6 @@ https://serverdensity.com
 https://servmask.com  
 https://shareup.app  
 https://shopery.com/jobs  
-https://shopify.com  
 https://shopify.com/  
 https://silverfin.com/  
 https://simplabs.com/  
@@ -975,7 +963,6 @@ https://uhurunetwork.com/
 https://untalent.org/jobs/home-based  
 https://upper.co/  
 https://upstack.co/  
-https://upwork.com  
 https://upwork.com/  
 https://upworthy.com/  
 https://usaa.com  
@@ -1019,7 +1006,6 @@ https://whitecapseo.com/
 https://whitespectre.com  
 https://whoishiring.io/#!/search/19.41/-43.14/2/?remote=true  
 https://wikihow.com/wikiHow:About-wikiHow  
-https://wikimediafoundation.org  
 https://wikimediafoundation.org/  
 https://wildbit.com/  
 https://wolfram.com  
