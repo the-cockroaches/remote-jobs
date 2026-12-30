@@ -14,7 +14,6 @@ https://teamit.com/
 https://remoteyeah.com
 
 http://achievetestprep.com/careers  
-http://aivitex.de/  
 https://animalz.co/join-us/  
 http://betterup.co  
 https://bill.com/about-us/jobs  
@@ -56,13 +55,11 @@ https://10up.com/careers/
 https://11onze.breezy.hr/  
 https://15five.com/  
 https://17hats.com/  
-https://18f.gsa.gov/  
 https://1password.com  
 https://4dayweek.io  
 https://6nomads.com/  
 https://abiturma.de/  
 https://ably.io/  
-https://about.fatmap.com/careers  
 https://about.gitlab.com/  
 https://about.sourcegraph.com/  
 https://aboutus.audiense.com/careers  
@@ -199,7 +196,6 @@ https://careers.ebury.com/
 https://careers.foundernest.com/jobs  
 https://careers.hotjar.com/  
 https://careers.hubuc.com/  
-https://careers.kickbacksystems.com  
 https://careers.streamloots.com/  
 https://careers.vmware.com/location/jobs?country=ESP%7CSpain  
 https://careers.worldmobile.io/?&location=Barcelona%2C%20ES#positions  
@@ -430,7 +426,6 @@ https://gotpro.com/
 https://govspend.com/careers/#openpositions  
 https://gradle.com/  
 https://grafana.com/  
-https://graphql.jobs/r/remote  
 https://graphyapp.com/careers  
 https://graylog.org/  
 https://gremlin.com  
@@ -538,7 +533,6 @@ https://jobs.lever.co/honeypot
 https://jobs.lever.co/manomano?location=Barcelona  
 https://jobs.lever.co/splicemachine/  
 https://jobs.lingokids.com/  
-https://jobs.nc43tech.com/#jobs  
 https://jobs.vistaprint.com/Vistaprint/go/Barcelona%2C-Spain/7789500/  
 https://jobs.yougov.com/jobs  
 https://jobsincrypto.net/  
@@ -814,7 +808,6 @@ https://remoteleaf.com
 https://remoteok.io/  
 https://remotepeople.io/  
 https://remotesome.com/  
-https://remotextra.com/  
 https://remotive.io/  
 https://renofi.com/  
 https://rent.spotahome.com/work-with-us  
@@ -917,7 +910,6 @@ https://taxscouts.es/unete-al-equipo/
 https://teamflow.com  
 https://teamsnap.com  
 https://teamtreehouse.com/  
-https://tech.parkassist.com  
 https://tecla.io/  
 https://ted.com/  
 https://teleport.org/  
@@ -999,7 +991,6 @@ https://webikon.sk/en/
 https://welcometothejungle.com/en/companies/andjaro/jobs  
 https://welcometothejungle.com/fr/companies/cubyn/jobs  
 https://wellsfargo.com/  
-https://welovegolang.com/  
 https://weworkremotely.com/  
 https://weworkremotely.com/top-remote-companies  
 https://whitecapseo.com/  
