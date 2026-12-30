@@ -91,14 +91,6 @@ https://anchorloans.com/
 https://andela.com/  
 https://andela.com/careers/#job-listing-section  
 https://andyet.com  
-https://angel.co/  
-https://angel.co/company/belvo/jobs  
-https://angel.co/company/fotograf-de-1/jobs  
-https://angel.co/company/iomob/jobs  
-https://angel.co/company/localistico  
-https://angel.co/company/nexiona/jobs  
-https://angel.co/company/xceed/jobs  
-https://angel.co/jobs  
 https://angellist.com/  
 https://anomali.com/company/careers  
 https://apartmenttherapy.com/  
@@ -218,6 +210,7 @@ https://civicactions.com/
 https://clevertech.biz/  
 https://clojurejobboard.com/remote-clojure-jobs.html  
 https://close.com  
+https://close.com/careers  
 https://cloudbeds.com/  
 https://cloudbees.com/  
 https://cloudbees.com/careers/job  
@@ -527,7 +520,6 @@ https://jobs.graphcms.com
 https://jobs.jobvite.com/liferay/search?q=&r=&l=Remote%20-%20Spain&c=  
 https://jobs.landbot.io/  
 https://jobs.lever.co/capchase?commitment=Full%20-%20Time%20Remote&location=EU  
-https://jobs.lever.co/close.io/  
 https://jobs.lever.co/gunio  
 https://jobs.lever.co/honeypot  
 https://jobs.lever.co/manomano?location=Barcelona  
@@ -795,7 +787,7 @@ https://reducer.co.uk
 https://reinteractive.com/careers  
 https://remote.co/remote-jobs/  
 https://remote.com  
-https://remote.com/search  
+https://remote.com/jobs  
 https://remote.io/  
 https://remote.works-hub.com  
 https://remote4me.com/  
@@ -990,6 +982,14 @@ https://webfx.com
 https://webikon.sk/en/  
 https://welcometothejungle.com/en/companies/andjaro/jobs  
 https://welcometothejungle.com/fr/companies/cubyn/jobs  
+https://wellfound.com/  
+https://wellfound.com/company/belvo/jobs  
+https://wellfound.com/company/fotograf-de-2/jobs  
+https://wellfound.com/company/iomob/jobs  
+https://wellfound.com/company/localistico  
+https://wellfound.com/company/nexiona/jobs  
+https://wellfound.com/company/xceed/jobs  
+https://wellfound.com/jobs  
 https://wellsfargo.com/  
 https://weworkremotely.com/  
 https://weworkremotely.com/top-remote-companies  
