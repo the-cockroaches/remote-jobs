@@ -531,6 +531,7 @@ https://jaya.tech/
 https://jitbit.com/  
 https://jobandtalent.bamboohr.com/jobs/  
 https://jobhunt.ai/machinelearning-remote-jobs.html  
+https://joblist.io/  
 https://jobs.bestsecret.com/en/jobs.html?location=Granada  
 https://jobs.cvshealth.com/  
 https://jobs.drupal.org/home/type/telecommute-remote-3588  
