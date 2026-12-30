@@ -14,8 +14,6 @@ https://teamit.com/
 https://remoteyeah.com
 
 http://achievetestprep.com/careers  
-http://aivitex.de/  
-https://andela.com/  
 https://animalz.co/join-us/  
 http://betterup.co  
 https://bill.com/about-us/jobs  
@@ -55,16 +53,13 @@ http://zignaly.io/
 https://10up.com/  
 https://10up.com/careers/  
 https://11onze.breezy.hr/  
-https://15five.com  
 https://15five.com/  
 https://17hats.com/  
-https://18f.gsa.gov/  
 https://1password.com  
 https://4dayweek.io  
 https://6nomads.com/  
 https://abiturma.de/  
 https://ably.io/  
-https://about.fatmap.com/careers  
 https://about.gitlab.com/  
 https://about.sourcegraph.com/  
 https://aboutus.audiense.com/careers  
@@ -96,14 +91,6 @@ https://anchorloans.com/
 https://andela.com/  
 https://andela.com/careers/#job-listing-section  
 https://andyet.com  
-https://angel.co/  
-https://angel.co/company/belvo/jobs  
-https://angel.co/company/fotograf-de-1/jobs  
-https://angel.co/company/iomob/jobs  
-https://angel.co/company/localistico  
-https://angel.co/company/nexiona/jobs  
-https://angel.co/company/xceed/jobs  
-https://angel.co/jobs  
 https://angellist.com/  
 https://anomali.com/company/careers  
 https://apartmenttherapy.com/  
@@ -201,7 +188,6 @@ https://careers.ebury.com/
 https://careers.foundernest.com/jobs  
 https://careers.hotjar.com/  
 https://careers.hubuc.com/  
-https://careers.kickbacksystems.com  
 https://careers.streamloots.com/  
 https://careers.vmware.com/location/jobs?country=ESP%7CSpain  
 https://careers.worldmobile.io/?&location=Barcelona%2C%20ES#positions  
@@ -224,6 +210,7 @@ https://civicactions.com/
 https://clevertech.biz/  
 https://clojurejobboard.com/remote-clojure-jobs.html  
 https://close.com  
+https://close.com/careers  
 https://cloudbeds.com/  
 https://cloudbees.com/  
 https://cloudbees.com/careers/job  
@@ -234,7 +221,6 @@ https://codementor.io/
 https://codepen.io  
 https://codesandbox.io  
 https://codeship.com/  
-https://codestunts.com  
 https://codestunts.com/  
 https://codi.coop/en/about-us/busquem-socies/  
 https://cofense.com  
@@ -273,7 +259,6 @@ https://cryptojobslist.com/remote
 https://cueup.io/  
 https://customer.io  
 https://cyberwhale.tech  
-https://dailyremote.com  
 https://dailyremote.com/  
 https://dalenys.com/  
 https://dappradar.com/  
@@ -305,7 +290,6 @@ https://diversifytech.co/job-board
 https://dnsimple.com/  
 https://doc.clickup.com/p/h/4aw7y-533/ff8c70b304156ba/4aw7y-533  
 https://docker.com  
-https://doist.com  
 https://doist.com/  
 https://doist.com/jobs/  
 https://donestreet.com/  
@@ -402,7 +386,6 @@ https://getfilecloud.com/
 https://getharvest.com/  
 https://getimpala.com/  
 https://getsession.com  
-https://getshogun.com  
 https://getshogun.com/  
 https://getspruce.com/  
 https://getstencil.com/  
@@ -436,7 +419,6 @@ https://gotpro.com/
 https://govspend.com/careers/#openpositions  
 https://gradle.com/  
 https://grafana.com/  
-https://graphql.jobs/r/remote  
 https://graphyapp.com/careers  
 https://graylog.org/  
 https://gremlin.com  
@@ -538,13 +520,11 @@ https://jobs.graphcms.com
 https://jobs.jobvite.com/liferay/search?q=&r=&l=Remote%20-%20Spain&c=  
 https://jobs.landbot.io/  
 https://jobs.lever.co/capchase?commitment=Full%20-%20Time%20Remote&location=EU  
-https://jobs.lever.co/close.io/  
 https://jobs.lever.co/gunio  
 https://jobs.lever.co/honeypot  
 https://jobs.lever.co/manomano?location=Barcelona  
 https://jobs.lever.co/splicemachine/  
 https://jobs.lingokids.com/  
-https://jobs.nc43tech.com/#jobs  
 https://jobs.vistaprint.com/Vistaprint/go/Barcelona%2C-Spain/7789500/  
 https://jobs.yougov.com/jobs  
 https://jobsincrypto.net/  
@@ -571,7 +551,6 @@ https://kodify.recruitee.com/#section-26652
 https://koding.com  
 https://komoot.com  
 https://konkurenta.com  
-https://kraken.com  
 https://kraken.com/  
 https://kuali.co  
 https://labelbox.com/  
@@ -636,11 +615,9 @@ https://lullabot.com/
 https://lullabot.com/jobs  
 https://luxoft.com/  
 https://lytx.com/en-us/about-us/careers  
-https://madewithlove.com  
 https://madewithlove.com/  
 https://madewithover.com/  
 https://mahisoft.com/  
-https://mailerlite.com  
 https://mailerlite.com/  
 https://mailtrack.io/blog/tag/jobs/  
 https://malt.com/  
@@ -670,7 +647,6 @@ https://mindera.com/
 https://mixcloud.com/  
 https://mixmax.com  
 https://mixmax.com/careers  
-https://mobilejazz.com  
 https://mobilejazz.com/  
 https://modsquad.com/  
 https://moduscreate.com/  
@@ -750,7 +726,6 @@ https://payscale.com/
 https://paytmlabs.com/  
 https://pccomponentes.com/trabaja-con-nosotros  
 https://people-doc.com  
-https://percona.com  
 https://percona.com/  
 https://pex.com  
 https://pilot.co/  
@@ -804,7 +779,6 @@ https://reboot.studio/
 https://rechargepayments.com/  
 https://recurly.com/  
 https://redditinc.com  
-https://redhat.com  
 https://redhat.com/  
 https://redmonk.com  
 https://redoxengine.com/  
@@ -813,21 +787,19 @@ https://reducer.co.uk
 https://reinteractive.com/careers  
 https://remote.co/remote-jobs/  
 https://remote.com  
-https://remote.com/search  
+https://remote.com/jobs  
 https://remote.io/  
 https://remote.works-hub.com  
 https://remote4me.com/  
 https://remotebase.com  
 https://remotecrew.io  
-https://remotees.com/  
+https://remotefirstjobs.com/  
 https://remotegamejobs.com/  
 https://remotejobs.lat/  
 https://remoteleaf.com  
 https://remoteok.io/  
 https://remotepeople.io/  
-https://remotesome.com  
 https://remotesome.com/  
-https://remotextra.com/  
 https://remotive.io/  
 https://renofi.com/  
 https://rent.spotahome.com/work-with-us  
@@ -864,7 +836,6 @@ https://serverdensity.com
 https://servmask.com  
 https://shareup.app  
 https://shopery.com/jobs  
-https://shopify.com  
 https://shopify.com/  
 https://silverfin.com/  
 https://simplabs.com/  
@@ -931,7 +902,6 @@ https://taxscouts.es/unete-al-equipo/
 https://teamflow.com  
 https://teamsnap.com  
 https://teamtreehouse.com/  
-https://tech.parkassist.com  
 https://tecla.io/  
 https://ted.com/  
 https://teleport.org/  
@@ -977,7 +947,6 @@ https://uhurunetwork.com/
 https://untalent.org/jobs/home-based  
 https://upper.co/  
 https://upstack.co/  
-https://upwork.com  
 https://upwork.com/  
 https://upworthy.com/  
 https://usaa.com  
@@ -1013,15 +982,21 @@ https://webfx.com
 https://webikon.sk/en/  
 https://welcometothejungle.com/en/companies/andjaro/jobs  
 https://welcometothejungle.com/fr/companies/cubyn/jobs  
+https://wellfound.com/  
+https://wellfound.com/company/belvo/jobs  
+https://wellfound.com/company/fotograf-de-2/jobs  
+https://wellfound.com/company/iomob/jobs  
+https://wellfound.com/company/localistico  
+https://wellfound.com/company/nexiona/jobs  
+https://wellfound.com/company/xceed/jobs  
+https://wellfound.com/jobs  
 https://wellsfargo.com/  
-https://welovegolang.com/  
 https://weworkremotely.com/  
 https://weworkremotely.com/top-remote-companies  
 https://whitecapseo.com/  
 https://whitespectre.com  
 https://whoishiring.io/#!/search/19.41/-43.14/2/?remote=true  
 https://wikihow.com/wikiHow:About-wikiHow  
-https://wikimediafoundation.org  
 https://wikimediafoundation.org/  
 https://wildbit.com/  
 https://wolfram.com  
