@@ -383,6 +383,7 @@ https://fraudio.com/
 https://freeagent.com/  
 https://freelancermap.com/remote-jobs  
 https://freeletics.com/  
+https://freshremoteroles.com/  
 https://fuelmade.com/  
 https://fullfabric.com/  
 https://fullstackjob.com/jobs/remote-ok  
