@@ -817,6 +817,7 @@ https://remote.com/search
 https://remote.io/  
 https://remote.works-hub.com  
 https://remote4me.com/  
+https://www.remoet.dev/  
 https://remotebase.com  
 https://remotecrew.io  
 https://remotees.com/  
